@@ -30,7 +30,7 @@ Cursor) finish what they start, remember what they learn and spend less. More at
 
 #### Products
 
-Choose a job, then try the tool. Free and paid parts are described beside each link.
+[Choose a project and try a task](https://nirfeinste.in/try?utm_source=github&utm_medium=profile&utm_campaign=first-task) to open a guided example. Free and paid parts are described beside each link.
 
 | Product | Start here |
 |---------|------------|
